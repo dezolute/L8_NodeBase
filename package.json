@@ -1,0 +1,16 @@
+{
+  "license": "MIT",
+  "scripts": {
+    "start": "cross-env NODE_ENV=development nodemon src/index.js",
+    "build": "cross-env NODE_ENV=production nodemon src/index.js",
+    "deploy": "cross-env NODE_ENV=domain nodemon src/index.js"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
